@@ -1,6 +1,7 @@
 # 👋 HI
-🏫 **Computer Science** student at the [University of Pisa](https://www.unipi.it/) (**UNIPI**), focused on understanding and **building practical, well-structured software**.  
-💻 I have a solid foundation in C/C++, Java, and Python, while also focusing on modern web development with TypeScript, Next.js, and Tailwind CSS.  
-🏙️ I care about **clean code**, **scalability**, and **practical problem-solving**.  
+🏫 **Computer Science student** at the [University of Pisa](https://www.unipi.it/)
+📖 Focused on **backend development** and well-structured software 
+🔨 Building systems end to end: **APIs, data structures, and the algorithms** that make them fast.
+❓ I work mainly with **C/C++, Python and Java**, and use TypeScript and [Next.js](https://www.nextjs.org) for the web layer.
 
 My site [Portfolio](https://psite-kohl.vercel.app) 
